@@ -35,9 +35,9 @@ one configuration suitable for a real-time system and one that gives the highest
 | **Real-time** (≥ 30 FPS) | [model @ size] | [X] | [X] | [X] | [X] | [X] |
 | **Highest quality** | [model @ size] | [X] | [X] | [X] | [X] | [X] |
 
-![Quality vs speed](results/tradeoff.png)
+![Quality vs speed](tradeoff.png)
 
-Full table: [`results/results.csv`](results/results.csv)
+Full table: [`results.csv`](results.csv)
 
 ## Key findings
 
