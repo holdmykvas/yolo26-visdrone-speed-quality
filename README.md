@@ -32,8 +32,8 @@ one configuration suitable for a real-time system and one that gives the highest
 
 | Pick | Configuration | Conf. | Precision | Recall | F1 | FPS |
 |---|---|---|---|---|---|---|
-| **Real-time** (≥ 30 FPS) | [model @ size] | [X] | [X] | [X] | [X] | [X] |
-| **Highest quality** | [model @ size] | [X] | [X] | [X] | [X] | [X] |
+| **Real-time** (≥ 30 FPS) | yolo26s @1280 | 0.1 | 0.705 | 0.544 | 0.614 | 14.952 |
+| **Highest quality** | yolo26m 1280 | 0.1 | 0.677 | 0.496 | 0.572 | 32.228 |
 
 ![Quality vs speed](tradeoff.png)
 
@@ -69,9 +69,8 @@ The notebook downloads the dataset and model weights itself (the dataset is not 
 ```
 ├── README.md
 ├── visdrone_yolo26_tradeoff.ipynb   # the full experiment
-└── results/
-    ├── results.csv                   # all 24 configurations
-    └── tradeoff.png                  # quality vs speed plot
+├── results.csv                   # all 24 configurations
+└── tradeoff.png                  # quality vs speed plot
 ```
 
 ## Credits
